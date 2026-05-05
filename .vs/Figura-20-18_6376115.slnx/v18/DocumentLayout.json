@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 4\\figuras\\figura-20-18_6376115\\figura-20-18_6376115\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|solutionrelative:figura-20-18_6376115\\webform1.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\figura-20-18_6376115\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|solutionrelative:figura-20-18_6376115\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|c:\\users\\rodri\\desktop\\3\u00B0 ds a\\prof.arcides\\modulo i\\practica 4\\figuras\\figura-20-18_6376115\\figura-20-18_6376115\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE18DB0A-5F18-4653-9257-61B2F9828698}|Figura-20-18_6376115\\Figura-20-18_6376115.csproj|solutionrelative:figura-20-18_6376115\\webform1.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WebForm1.aspx.cs",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\WebForm1.aspx.cs",
+              "RelativeDocumentMoniker": "Figura-20-18_6376115\\WebForm1.aspx.cs",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\WebForm1.aspx.cs",
+              "RelativeToolTip": "Figura-20-18_6376115\\WebForm1.aspx.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T21:00:17.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\Web.config",
+              "RelativeDocumentMoniker": "Figura-20-18_6376115\\Web.config",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\Web.config",
+              "RelativeToolTip": "Figura-20-18_6376115\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-04T21:40:47.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WebForm1.aspx",
+              "DocumentMoniker": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\WebForm1.aspx",
+              "RelativeDocumentMoniker": "Figura-20-18_6376115\\WebForm1.aspx",
+              "ToolTip": "C:\\Users\\rodri\\Desktop\\3\u00B0 DS A\\Prof.Arcides\\MODULO I\\PRACTICA 4\\FIGURAS\\Figura-20-18_6376115\\Figura-20-18_6376115\\WebForm1.aspx",
+              "RelativeToolTip": "Figura-20-18_6376115\\WebForm1.aspx",
+              "LogicalView": "7651a702-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2026-05-04T21:36:45.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
